@@ -27,4 +27,4 @@ Tra theo tên, idea, tag; trả reference phù hợp nhất với link và lý d
 - Creation ID: `108a0397-56b6-4d83-87db-b1d01c535f54`.
 - URL: https://seawork.sea.com/artifacts/108a0397-56b6-4d83-87db-b1d01c535f54
 - Khi sửa trang, lấy bản hiện tại rồi cập nhật cùng ID/URL, giữ nguyên quyền chia sẻ; không tạo bản trùng.
-- Bản HTML địa phương: `output/video-references.html`.
+- Trang chủ dùng tên `index.html`, bản địa phương tại `output/index.html` (người dùng yêu cầu đổi tên trang chủ). Khi cập nhật thư viện, đồng bộ `output/index.html` với `output/video-references.html` để tránh dùng nhầm bản cũ. Trước khi cập nhật repo/Vercel, kiểm tra cấu trúc thật để đặt `index.html` vào đúng thư mục phục vụ website.
